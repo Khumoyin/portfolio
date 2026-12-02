@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xumoyin Usmanov | Portfolio</title>
+  <meta name="description" content="Xumoyin Usmanovning shaxsiy portfoliosi: tajriba, loyihalar va bog‘lanish.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Asosiy menyu">
+      <a href="#hero">Xumoyin Usmanov</a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menyuni ochish" hidden>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <ul id="nav-links">
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#contact">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Xumoyin Usmanov</h1>
+      <p>Kasb: keyinroq aniqlashtiriladi</p>
+      <a href="#contact">Bog‘lanish</a>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Men haqimda</h2>
+      <p>Men Aloqabank’da bankomatlar bilan ishlayman va texnologiyalarga qiziqaman.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Loyihalar</h2>
+      <article>
+        <h3>To-do Android ilovasi</h3>
+        <p>Vazifalarni ko‘rish va boshqarish uchun ishlab chiqilayotgan Android ilovasi.</p>
+        <a href="https://github.com/Khumoyin/Khumoyin/tree/main/todo-apk">APK fayllarini ko‘rish</a>
+      </article>
+      <article>
+        <h3>Loyiha 2</h3>
+        <p>Bu joy keyinroq loyiha ma’lumotlari bilan to‘ldiriladi.</p>
+      </article>
+      <article>
+        <h3>Loyiha 3</h3>
+        <p>Bu joy keyinroq loyiha ma’lumotlari bilan to‘ldiriladi.</p>
+      </article>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Bog‘lanish</h2>
+      <p>Email va boshqa aloqa ma’lumotlari keyinroq qo‘shiladi.</p>
+      <p>Bu namuna forma: xabar hali hech qayerga yuborilmaydi.</p>
+      <form id="contact-form">
+        <label for="contact-name">Ismingiz</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        <label for="contact-message">Xabar</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+        <button type="submit" disabled>Yuborish</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <noscript><p>Demo formani sinash uchun JavaScript yoqilgan bo‘lishi kerak.</p></noscript>
+      <ul>
+        <li><a href="https://github.com/Khumoyin">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Xumoyin Usmanov — shaxsiy portfolio.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
